@@ -18,8 +18,9 @@ export default function ThemeButton() {
     return (
         <button
             onClick={toggleTheme}
+            data-testid="theme-btn"
             className={`px-4 py-2 rounded-md transition-colors ${
-                isDark ? "bg-gray-800 text-white" : "bg-blue-500 text-white"
+                isDark ? "bg-gray-800 text-white" : "bg-blue-500 text-gray-200"
             }`}
         >
             {isDark ? "Hell" : "Dunkel"}

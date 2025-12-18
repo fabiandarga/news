@@ -1,0 +1,28 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`Loads the CategoryLink 1`] = `
+<button
+  class="px-4 py-2 rounded-md transition-colors bg-blue-500 text-gray-200"
+  data-testid="theme-btn"
+>
+  Dunkel
+</button>
+`;
+
+exports[`Loads the ThemeButton 1`] = `
+<button
+  class="px-4 py-2 rounded-md transition-colors bg-blue-500 text-gray-200"
+  data-testid="theme-btn"
+>
+  Dunkel
+</button>
+`;
+
+exports[`ThemeButton wechselt theme 1`] = `
+<button
+  class="px-4 py-2 rounded-md transition-colors bg-blue-500 text-gray-200"
+  data-testid="theme-btn"
+>
+  Dunkel
+</button>
+`;

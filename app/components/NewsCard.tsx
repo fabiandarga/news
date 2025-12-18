@@ -22,7 +22,7 @@ export default function NewsCard({ id, title, excerpt, author, date, category }:
 
         <article className="border p-4 rounded-lg shadow-sm bg-white hover:shadow-md transition-shadow">
             <h2 className="text-xl font-bold text-gray-800">{title}</h2>
-             {category && <CategoryLink category={category} pushFunc={}/> }
+             {category && <CategoryLink category={category} /> }
                 
             <p className="mt-3 text-gray-600">{excerpt}</p>
 

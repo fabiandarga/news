@@ -15,7 +15,7 @@ export default async function CategoryPage({ params }: CategoryPageProps) {
     return (
         <main className="p-8">
             <div className="mb-6">
-                <Link href="/" className="text-blue-500 hover:underline">
+                <Link href="/" className="text-blue-500 hover:underline" data-testid="back-btn">
                     ← Zurück zur Übersicht
                 </Link>
             </div>
